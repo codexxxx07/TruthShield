@@ -4,7 +4,7 @@
 
 TruthShield is a website trust and threat-intelligence platform. It inspects any link across
 certificates, hosting, content and behaviour, then returns a single, **explainable** risk
-verdict an analyst can act on before anyone clicks.
+verdict an analyst can act on before anyone click.
 
 > This repository currently ships a **complete, frontend-only product** built on a deterministic
 > simulated data layer. No live scanner or backend is connected — every result is generated
